@@ -1,0 +1,36 @@
+# Dependency directories
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Java/Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+.mvn/
+maven/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*.DS_Store
+.antigravityignore
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+build_log.txt
+run_log.txt
+run_log_full.txt
+*.log
